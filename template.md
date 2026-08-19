@@ -130,7 +130,6 @@ Dokumen ini merinci kebutuhan fungsional dan teknis pembangunan aplikasi pengelo
 ---
 
 > **Catatan untuk AI Coding Assistant:**
-> - Setiap **layanan** di Bagian 2 → 1 modul Filament Resource + set tabel database
 > - Setiap **alur** → urutan status pada kolom `status` di tabel transaksi
 > - Setiap **data yang dicatat** → kolom-kolom pada tabel yang bersangkutan
 > - Setiap **aturan bisnis** → validasi dan business logic di Model/Controller
