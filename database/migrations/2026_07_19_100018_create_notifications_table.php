@@ -13,18 +13,11 @@ return new class extends Migration
     {
         Schema::create('notifications', function (Blueprint $table) {
             $table->uuid('id')->primary();
-            $table->foreignId('user_id')
-                ->constrained('users')->cascadeOnDelete();
-            $table->string('title');
-            $table->text('message');
-            $table->string('type'); // in_app / whatsapp / both
-            $table->json('channel_status')->nullable();
-            $table->nullableMorphs('related');
+            $table->string('type');
+            $table->morphs('notifiable');
+            $table->text('data');
             $table->timestamp('read_at')->nullable();
             $table->timestamps();
-
-            $table->index(['user_id', 'read_at']);
-            $table->index('type');
         });
     }
 

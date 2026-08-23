@@ -22,7 +22,7 @@ class UserSeeder extends Seeder
 
         // 1. Admin
         $admin = User::firstOrCreate(
-            ['email' => 'admin@sil.test'],
+            ['email' => 'admin@ppl.ac.id'],
             [
                 'name' => 'Administrator SIL-PPD',
                 'password' => $password,
@@ -37,7 +37,7 @@ class UserSeeder extends Seeder
 
         // 2. Kasubbag ADUM
         $adum = User::firstOrCreate(
-            ['email' => 'adum@sil.test'],
+            ['email' => 'adum@ppl.ac.id'],
             [
                 'name' => 'Kasubbag Administrasi Umum',
                 'password' => $password,
@@ -52,7 +52,7 @@ class UserSeeder extends Seeder
 
         // 3. KPA
         $kpa = User::firstOrCreate(
-            ['email' => 'kpa@sil.test'],
+            ['email' => 'kpa@ppl.ac.id'],
             [
                 'name' => 'Direktur / Pejabat KPA',
                 'password' => $password,
@@ -67,7 +67,7 @@ class UserSeeder extends Seeder
 
         // 4. PPK
         $ppk = User::firstOrCreate(
-            ['email' => 'ppk@sil.test'],
+            ['email' => 'ppk@ppl.ac.id'],
             [
                 'name' => 'Pejabat Pembuat Komitmen (PPK)',
                 'password' => $password,
@@ -82,7 +82,7 @@ class UserSeeder extends Seeder
 
         // 5. Pejabat Pengadaan
         $pejabatPengadaan = User::firstOrCreate(
-            ['email' => 'pejabat.pengadaan@sil.test'],
+            ['email' => 'pejabat.pengadaan@ppl.ac.id'],
             [
                 'name' => 'Pejabat Pengadaan Barang/Jasa',
                 'password' => $password,
@@ -97,7 +97,7 @@ class UserSeeder extends Seeder
 
         // 6. Bendahara
         $bendahara = User::firstOrCreate(
-            ['email' => 'bendahara@sil.test'],
+            ['email' => 'bendahara@ppl.ac.id'],
             [
                 'name' => 'Bendahara Pengeluaran',
                 'password' => $password,
@@ -112,7 +112,7 @@ class UserSeeder extends Seeder
 
         // 7. Pengelola BMN
         $bmn = User::firstOrCreate(
-            ['email' => 'bmn@sil.test'],
+            ['email' => 'bmn@ppl.ac.id'],
             [
                 'name' => 'Pengelola BMN',
                 'password' => $password,
@@ -127,7 +127,7 @@ class UserSeeder extends Seeder
 
         // 8. Unit Kerja / Pengusul (Prodi Seni Kuliner)
         $prodi = User::firstOrCreate(
-            ['email' => 'prodi.kuliner@sil.test'],
+            ['email' => 'prodi.kuliner@ppl.ac.id'],
             [
                 'name' => 'Kaprodi Seni Kuliner',
                 'password' => $password,
@@ -142,7 +142,7 @@ class UserSeeder extends Seeder
 
         // 9. Sample Vendor User
         $vendorUser = User::firstOrCreate(
-            ['email' => 'vendor@sil.test'],
+            ['email' => 'vendor@ppl.ac.id'],
             [
                 'name' => 'Direktur PT Lombok Maju Bersama',
                 'password' => $password,
@@ -161,7 +161,7 @@ class UserSeeder extends Seeder
                 'director_name' => 'Ahmad Fauzi, S.T.',
                 'address' => 'Jl. Majapahit No. 45, Mataram, NTB',
                 'phone' => '081234567898',
-                'email' => 'vendor@sil.test',
+                'email' => 'vendor@ppl.ac.id',
                 'npwp' => '01.234.567.8-901.000',
                 'nib' => '9120001234567',
                 'verification_status' => VendorVerificationStatus::Verified,

@@ -78,9 +78,4 @@ class User extends Authenticatable implements FilamentUser
     {
         return $this->hasMany(ProcurementProposal::class, 'proposed_by');
     }
-
-    public function notifications(): HasMany
-    {
-        return $this->hasMany(Notification::class);
-    }
 }
